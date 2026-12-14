@@ -1,0 +1,41 @@
+ATLAS / OUTIL DE CARTOGRAPHIE
+
+Dans le bouton Carte du bandeau, choisissez la couleur ou l'image de fond du
+plan. Ces réglages sont enregistrés dans le JSON exporté et restaurés à
+l'importation.
+
+Sur Windows, double-cliquez sur LANCER-ATLAS-WINDOWS.bat.
+Sinon, ouvrez index.html dans un navigateur. Ne double-cliquez pas sur app.js.
+Pas d’installation requise.
+Une carte de démonstration s’affiche au premier lancement.
+Pour démarrer de zéro : bouton Carte > Nouvelle carte vide.
+
+- Texte, Article, Vidéo : choisissez l’outil, puis cliquez sur le plan.
+  Saisissez le contenu et l’adresse dans le panneau Sélection.
+- Image : choisissez un fichier ou glissez-le sur le plan.
+- Sélection multiple : avec l’outil Sélection, cliquez dans un espace vide
+  puis glissez pour entourer plusieurs éléments. Ils peuvent ensuite être
+  déplacés ensemble en glissant l’un d’eux ; Suppr les retire tous et Échap
+  annule la sélection.
+- Mise en forme du texte : sélectionnez un élément texte pour régler sa
+  taille, son alignement, son poids, son italique et son soulignement.
+- Zone : tracez un cadre, puis réglez sa forme, son contour et son fond.
+  La zone sert de fond visuel ; elle ne déplace pas les cartes qu’elle entoure.
+- Relier : sélectionnez un style dans la légende, puis cliquez sur la
+  carte de départ et celle d’arrivée. La ligne suit les deux cartes.
+  Une relation peut avoir sa propre annotation et changer de style.
+  Les cases de la légende masquent ou affichent les connexions par style.
+- Styles d’élément : créez un style dans la Légende, puis cliquez sur son
+  nom pour afficher ses options directement sous la légende. Masquer un
+  style ne masque pas les cartes qu’il entoure.
+
+- Copier-coller : sélectionnez un ou plusieurs éléments, puis utilisez
+  Cmd/Ctrl + C et Cmd/Ctrl + V. Les connexions entre éléments copiés sont
+  également reproduites.
+
+Exportez le JSON pour conserver un fichier autonome avec ses images.
+Le brouillon du navigateur n’est pas une sauvegarde fiable, surtout si
+le navigateur limite le stockage des fichiers ouverts en local.
+
+Les liens externes et les vidéos nécessitent Internet. Si YouTube refuse
+la lecture intégrée depuis un fichier local, utilisez « Ouvrir la vidéo ».

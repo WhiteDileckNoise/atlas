@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas outil de cartographie</title>
+<link rel="stylesheet" href="style.css">
+<header>
+  <div class="brand"><span class="mark" aria-hidden="true">✳</span> Atlas <small>Outil de cartographie</small></div>
+  <input id="title" aria-label="Nom de la carte" maxlength="120">
+  <div class="files"><div class="view-switch" aria-label="Mode d’affichage"><button id="view-2d" aria-pressed="true">2D</button><button id="view-3d" aria-pressed="false" hidden>3D</button></div><button id="import">Ouvrir JSON</button><button id="export" class="primary">Exporter JSON</button></div>
+</header>
+<main>
+  <aside id="left-panel">
+    <details id="selection-panel" open>
+      <summary>Sélection</summary>
+      <label id="frame-picker-label" hidden>Élément à modifier <select id="frame-picker"></select></label>
+      <div id="properties"></div>
+    </details>
+  </aside>
+  <div id="board" tabindex="0" aria-label="Plan de cartographie">
+    <div id="scene"><div id="zones"></div><svg id="lines" xmlns="http://www.w3.org/2000/svg"></svg><div id="cards"></div></div>
+    <div id="selection-marquee" hidden aria-hidden="true"></div>
+    <nav aria-label="Outils de la carte" id="toolbar">
+      <button id="map-toggle" title="Réglages de la carte"><span class="tool-icon">▦</span><span>Carte</span></button>
+      <button data-tool="select" aria-pressed="true" title="Sélection"><span class="tool-icon">↖</span><span>Sélection</span></button><button data-tool="pan" title="Déplacer le plan"><span class="tool-icon">✋</span><span>Main</span></button>
+      <button data-tool="text" title="Ajouter un texte"><span class="tool-icon">T</span><span>Texte</span></button><button data-tool="link" title="Ajouter un article"><span class="tool-icon">↗</span><span>Article</span></button><button data-tool="video" title="Ajouter une vidéo"><span class="tool-icon">▶</span><span>Vidéo</span></button>
+      <button id="image" title="Ajouter une image"><span class="tool-icon">▧</span><span>Image</span></button><button data-tool="edge" title="Relier des éléments"><span class="tool-icon">⌁</span><span>Relier</span></button><button data-tool="zone" title="Tracer une zone"><span class="tool-icon">□</span><span>Zone</span></button>
+    </nav>
+    <div id="map-panel" hidden>
+      <strong>Carte</strong>
+      <label>Couleur de fond <input id="background-color" type="color" value="#0b0b0b"></label>
+      <div id="background-colors" aria-label="Palette de couleurs du fond"></div>
+      <div class="background-actions"><button id="background-image">Choisir une image de fond</button><button id="clear-background-image">Retirer l’image</button></div>
+      <button id="blank">Nouvelle carte vide</button>
+    </div>
+    <div id="zoom"><button id="out" aria-label="Zoom arrière">−</button><output id="scale"></output><button id="in" aria-label="Zoom avant">+</button><button id="fit">Tout voir</button></div>
+  </div>
+  <aside id="right-panel">
+    <section class="legend-section" aria-labelledby="legend-title">
+      <h2 id="legend-title">Légende</h2>
+      <p>Les styles sont partagés. Masquez un style pour isoler un niveau de lecture.</p>
+      <h2 class="legend-heading">Connexions</h2>
+      <div id="legend"></div><button id="add-style">+ Style de relation</button>
+      <h2 class="legend-heading">Éléments</h2>
+      <p id="frame-style-hint"></p>
+      <div id="frame-legend"></div>
+      <div class="frame-actions"><button id="add-frame-style">+ Style d’élément</button><button id="custom-frame" title="Créer les nouveaux éléments sans style partagé">Sans style</button></div>
+      <div id="legend-properties"></div>
+    </section>
+  </aside>
+</main>
+<footer><span id="status" role="status"></span></footer>
+<input type="file" id="json-file" accept=".json,application/json" hidden>
+<input type="file" id="image-file" accept="image/*" multiple hidden>
+<input type="file" id="background-image-file" accept="image/*" hidden>
+<script src="app.js" defer></script>
+</html>

@@ -1,0 +1,9 @@
+.DS_Store
+._*
+Thumbs.db
+node_modules/
+/dist/
+/atlas-outil-cartographie-eleves*/
+*.zip
+*.json
+!/examples/atlas-exemple.json

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "title": "Atlas — Enquête fictive",
+  "background": "#0b0b0b",
+  "backgroundImage": "",
+  "nodes": [
+    { "id": "question", "type": "text", "label": "Question de départ", "x": 50, "y": 120, "w": 220, "color": "#67c6a3", "url": "", "src": "" },
+    { "id": "observation", "type": "text", "label": "Observation à vérifier", "x": 360, "y": 120, "w": 240, "color": "#85aeff", "url": "", "src": "" }
+  ],
+  "zones": [
+    { "id": "premiere-zone", "type": "zone", "label": "PISTES", "x": 335, "y": 55, "w": 290, "h": 185, "color": "#85aeff", "opacity": 10, "shape": "rect", "border": "dash", "width": 2 }
+  ],
+  "styles": [
+    { "id": "piste", "label": "Piste d’enquête", "color": "#85aeff", "dash": "dash", "width": 3, "curve": "curve", "arrow": true, "visible": true }
+  ],
+  "edges": [
+    { "id": "piste-1", "from": "question", "to": "observation", "style": "piste", "label": "à vérifier" }
+  ],
+  "frameStyles": []
+}
